@@ -30,19 +30,53 @@
 
 // Selfwork 2
 
-function printNumbers(n) {
+// function printNumbers(n) {
 
-    for (let i = 1; i <= n; i++) {
-        if (i % 15 === 0) {
-            console.log("FizzBuzz");
-        } else if (i % 3 === 0) {
-            console.log("Fizz");
-        } else if (i % 5 === 0) {
-            console.log("Buzz");
-        } else {
-            console.log(i);
-        };
-    };
+//     for (let i = 1; i <= n; i++) {
+//         if (i % 15 === 0) {
+//             console.log("FizzBuzz");
+//         } else if (i % 3 === 0) {
+//             console.log("Fizz");
+//         } else if (i % 5 === 0) {
+//             console.log("Buzz");
+//         } else {
+//             console.log(i);
+//         };
+//     };
+// };
+
+// printNumbers(20);
+
+
+// Selfwork 3
+
+function countNumberLenght(number) {
+    if (number < 10) {
+        return '1 cifra';
+    } else if (number < 99) {
+        return '2 cifre';
+    } else if (number <= 999) {
+        return '3 cifre';
+    } else {
+        return 'Numero troppo grande';
+    }
 };
 
-printNumbers(20);
+let countResults = countNumberLenght(55);
+
+console.log(countResults);
+
+
+// Selfwork 3 (alternative)
+
+// function countNumberLenght(number) {
+//     if (number <= 999) {
+//         return `Il numero ha ${String(number).length} cifre`;
+//     } else {
+//         return 'Numero troppo grande';
+//     };
+// };
+
+// let countResults = countNumberLenght(1000);
+
+// console.log(countResults);
