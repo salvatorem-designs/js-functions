@@ -85,7 +85,7 @@ console.log(countResults);
 // Selfwork 4
 
 function isPalindrome(word) {
-    const wordWithoutSpaces = word.split(' ').join('');
+    const wordWithoutSpaces = word.replace(/ /g, '');
 
     const reversedWord = wordWithoutSpaces.split('').reverse().join('');
 
@@ -97,3 +97,19 @@ function isPalindrome(word) {
 };
 
 isPalindrome('i topi non avevano nipoti');
+
+// Selfwork 4 (alternative)
+
+// function isPalindrome(word) {
+//     const wordWithoutSpaces = word.split(' ').join('');
+
+//     const reversedWord = wordWithoutSpaces.split(' ').reverse();
+
+//     if (wordWithoutSpaces == reversedWord) {
+//         console.log(true);
+//     } else {
+//         console.log(false);
+//     }
+// };
+
+// isPalindrome('i topi non avevano nipoti');
