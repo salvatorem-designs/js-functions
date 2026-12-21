@@ -80,3 +80,20 @@ console.log(countResults);
 // let countResults = countNumberLenght(1000);
 
 // console.log(countResults);
+
+
+// Selfwork 4
+
+function isPalindrome(word) {
+    const wordWithoutSpaces = word.split(' ').join('');
+
+    const reversedWord = wordWithoutSpaces.split('').reverse().join('');
+
+    if (wordWithoutSpaces == reversedWord) {
+        console.log(true);
+    } else {
+        console.log(false);
+    };
+};
+
+isPalindrome('i topi non avevano nipoti');
